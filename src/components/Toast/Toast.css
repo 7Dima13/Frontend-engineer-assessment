@@ -1,0 +1,67 @@
+/* Toast.css */
+.toast {
+    position: fixed;
+    bottom: 16px;
+    right: 16px;
+    min-width: 220px;
+    padding: 12px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+
+   
+    opacity: 0;
+    transform: translateX(100%);
+    animation: toastIn 0.3s forwards, toastOut 0.3s forwards;
+    animation-delay: 0s, 2.7s;
+    
+}
+
+.toast-success {
+    background-color: #4caf50;
+}
+
+.toast-error {
+    background-color: #f44336;
+}
+
+.toast-info {
+    background-color: #2196f3;
+}
+
+.toast-close {
+    margin-left: 8px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Анімації */
+@keyframes toastIn {
+    from {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes toastOut {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(100%);
+    }
+}
